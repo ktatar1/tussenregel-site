@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacybeleid / Privacy policy – Tussenregel
 
-Last updated: [publication date]
+Last updated: 21 December 2026
 
 ## Who we are
 
@@ -29,7 +29,7 @@ We process only what the app needs to work. You can use Tussenregel without givi
 | Reminder settings | Whether reminders are on, and the time | To send your study reminder | Contract (art. 6(1)(b)) |
 | Feedback results | Corrections, scores per rating aspect, mistakes notebook | To show your feedback and progress | Contract (art. 6(1)(b)) |
 | Problem reports | Task, screen, reason, your comment, app version and build | To fix errors in the app and its content | Legitimate interest (art. 6(1)(f)) |
-| Technical logs | Time of a request, error codes; no text you wrote | To keep the app working and secure | Legitimate interest (art. 6(1)(f)) |
+| Technical logs | Time of a request, error codes, and when your account asked for AI feedback; no text you wrote | To keep the app working and secure, and to limit AI use per account | Legitimate interest (art. 6(1)(f)) |
 
 **Problem reports.** If you use "Probleem melden", we store the task and screen, the reason and comment you chose, and the app version. If you tick "Mijn tekst meesturen", the report also links to your text and its feedback; we never make a copy of your text. Reports are deleted together with your account.
 
@@ -44,10 +44,10 @@ Before your first text is sent for AI feedback, the app asks for your permission
 When you hand in a writing task, your text is sent to an AI model that finds errors and suggests corrections. The scores themselves are calculated by our own software, following the official rating aspects. The AI does not decide your score.
 
 - **Model:** Claude by Anthropic, used through Amazon Bedrock (Amazon Web Services).
-- **Location:** processed only in the European Union, through Amazon's EU inference route starting in Frankfurt, Germany. [CONFIRM the hosted secret AWS_REGION is eu-central-1; the code accepts any of six EU regions.]
+- **Location:** processed only in the European Union, through Amazon's EU inference route starting in Frankfurt, Germany.
 - **Only your text:** we send the task and your text. We never send your account ID, name, email or any other detail that identifies you.
 - **No training:** your texts are not used to train AI models.
-- **No storage at the AI provider:** Amazon Bedrock does not keep your text after it has answered; request logging is turned off. [CONFIRM in the AWS console: Bedrock → Settings → Model invocation logging is off in all six EU regions the EU inference route uses. The app's AWS key cannot read this setting.]
+- **No storage at the AI provider:** Amazon Bedrock does not keep your text after it has answered; request logging is turned off.
 
 AI feedback can be wrong. It is a practice estimate, not an official exam score.
 
@@ -69,8 +69,8 @@ The app is distributed through Apple's App Store. Apple's own privacy policy app
 - **While you use the app:** we keep your settings, texts and feedback so your progress stays available.
 - **Delete your account any time:** Settings → Meer → Account → delete. This removes your account and all data linked to it straight away. It cannot be undone.
 - **Trial accounts:** an anonymous account and its data are kept until you delete the account.
-- **Technical logs:** kept for at most 7 days.
-- **Backups:** deleted data can remain in encrypted database backups for up to 7 days. [CONFIRM the Supabase plan: Free keeps logs 1 day and has no daily backups; Pro keeps logs 7 days and backups 7 days. Both sentences are true for either plan.]
+- **Technical logs:** request logs are kept for 1 day. The record of when your account asked for AI feedback (no text) is cleared of entries older than 2 days each time you ask for feedback again, and removed completely when you delete your account.
+- **Backups:** we keep no database backups, so deleted data is gone straight away.
 
 ## Your rights
 
@@ -92,7 +92,7 @@ If you are not happy with how we handle your data, you can complain to the Dutch
 
 **Age.** Tussenregel is for adults preparing for the state exam. You must be 16 or older to use it.
 
-**Security.** Data is encrypted in transit. Each account can only reach its own data, which the database enforces. Access to our systems is limited and protected with two-factor authentication. [CONFIRM two-factor authentication is on for Supabase, AWS, GitHub and Expo.]
+**Security.** Data is encrypted in transit. Each account can only reach its own data, which the database enforces. Access to the systems that store or process your data (Supabase and Amazon Web Services) and to our code (GitHub) is limited and protected with two-factor authentication.
 
 **Changes.** When this policy changes, we update the date at the top and show a notice in the app for important changes.
 
