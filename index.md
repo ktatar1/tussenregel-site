@@ -4,6 +4,7 @@ title: Tussenregel
 
 # Tussenregel
 
-An exam coach for adults preparing for the Dutch Staatsexamen NT2 Programma I (B1). Coming soon.
+An exam coach for adults preparing for the Dutch Staatsexamen NT2 Programma I (B1).
 
-Contact: support@tussenregel.nl
+- [Privacy policy](/privacy/)
+- Contact: support@tussenregel.nl
