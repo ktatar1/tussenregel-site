@@ -28,6 +28,7 @@ We process only what the app needs to work. You can use Tussenregel without givi
 | Word progress | Which words you have reviewed and when to repeat them | To plan your vocabulary review | Contract (art. 6(1)(b)) |
 | Reminder settings | Whether reminders are on, and the time | To send your study reminder | Contract (art. 6(1)(b)) |
 | Feedback results | Corrections, scores per rating aspect, mistakes notebook | To show your feedback and progress | Contract (art. 6(1)(b)) |
+| Consent record | Whether you gave or withdrew permission for AI feedback, and when | To show that we asked for and respected your permission | Legal obligation (art. 6(1)(c), GDPR art. 7(1)) |
 | Problem reports | Task, screen, reason, your comment, app version and build | To fix errors in the app and its content | Legitimate interest (art. 6(1)(f)) |
 | Technical logs | Time of a request, error codes, and when your account asked for AI feedback; no text you wrote | To keep the app working and secure, and to limit AI use per account | Legitimate interest (art. 6(1)(f)) |
 
@@ -39,7 +40,7 @@ Please do not write sensitive personal details (for example health information o
 
 ## AI feedback on your writing
 
-Before your first text is sent for AI feedback, the app asks for your permission. Without it, no text is sent to the AI. You can withdraw your permission at any time by deleting your account.
+Before your first text is sent for AI feedback, the app asks for your permission. Without it, no text is sent to the AI. You can withdraw your permission at any time in Settings → Meer → Account → AI-feedback. Texts are then no longer sent to the AI. Your texts and the feedback you already received stay until you delete your account. Texts you hand in while AI feedback is off are kept, and get feedback once you turn it on again. A feedback request that is already being processed at that moment may still finish, including its one automatic retry and the follow-up check.
 
 When you hand in a writing task, your text is sent to an AI model that finds errors and suggests corrections. The scores themselves are calculated by our own software, following the official rating aspects. The AI does not decide your score.
 
@@ -70,6 +71,7 @@ The app is distributed through Apple's App Store. Apple's own privacy policy app
 - **Delete your account any time:** Settings → Meer → Account → delete. This removes your account and all data linked to it straight away. It cannot be undone.
 - **Trial accounts:** an anonymous account and its data are kept until you delete the account.
 - **Technical logs:** request logs are kept for 1 day. The record of when your account asked for AI feedback (no text) is cleared of entries older than 2 days each time you ask for feedback again, and removed completely when you delete your account.
+- **Consent record:** kept as long as your account exists, deleted with it.
 - **Backups:** we keep no database backups, so deleted data is gone straight away.
 
 ## Your rights
@@ -80,7 +82,7 @@ Under the GDPR you have the right to:
 - have wrong data corrected;
 - have your data deleted, which you can do yourself in the app;
 - receive your data in a common format (data portability);
-- withdraw your consent for AI feedback;
+- withdraw your consent for AI feedback (in the app: Settings → Meer → Account → AI-feedback);
 - object to processing based on our legitimate interest;
 - ask us to restrict processing.
 
