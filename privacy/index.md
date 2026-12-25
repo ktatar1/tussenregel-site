@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacybeleid / Privacy policy – Tussenregel
 
-Last updated: 21 December 2026
+Last updated: 25 December 2026
 
 ## Who we are
 
@@ -23,20 +23,26 @@ We process only what the app needs to work. You can use Tussenregel without givi
 | --- | --- | --- | --- |
 | Anonymous account ID | A random code linked to your phone | To keep your practice and progress together | Contract (art. 6(1)(b)) |
 | Your settings | App language, translation language, exam date, study days, goal | To show the app in your language and plan your practice | Contract (art. 6(1)(b)) |
-| Your practice answers | The texts you write in a writing task | To give you feedback and track your progress | Contract (art. 6(1)(b)) and your consent for AI feedback (art. 6(1)(a)) |
-| Practice history | Attempts, answers, timings | To show your progress and plan your practice | Contract (art. 6(1)(b)) |
-| Word progress | Which words you have reviewed and when to repeat them | To plan your vocabulary review | Contract (art. 6(1)(b)) |
-| Reminder settings | Whether reminders are on, and the time | To send your study reminder | Contract (art. 6(1)(b)) |
-| Feedback results | Corrections, scores per rating aspect, mistakes notebook | To show your feedback and progress | Contract (art. 6(1)(b)) |
+| Your texts | The texts you write in a writing task | To keep your work and give you feedback | Contract (art. 6(1)(b)); for sending them to the AI: your consent (art. 6(1)(a)) |
+| Your reading answers | The answers you choose at a reading text, and whether they are right | To show your result and the explanation | Contract (art. 6(1)(b)) |
+| Practice history | Which tasks and reading texts you opened and finished, when you answered each reading question, how long you practised, and the last day you used the app | To show your progress and plan your practice | Contract (art. 6(1)(b)) |
+| Feedback results | Corrections, scores per rating aspect, the kinds of mistakes you make | To show your feedback and progress, and to give better feedback on your next text | Contract (art. 6(1)(b)) |
 | Consent record | Whether you gave or withdrew permission for AI feedback, and when | To show that we asked for and respected your permission | Legal obligation (art. 6(1)(c), GDPR art. 7(1)) |
 | Problem reports | Task, screen, reason, your comment, app version and build | To fix errors in the app and its content | Legitimate interest (art. 6(1)(f)) |
-| Technical logs | Time of a request, error codes, and when your account asked for AI feedback; no text you wrote | To keep the app working and secure, and to limit AI use per account | Legitimate interest (art. 6(1)(f)) |
+| Test version: your invitation | Your email address, and your name if we have it | To invite you to the test version through Apple's TestFlight | Legitimate interest (art. 6(1)(f)) |
+| Test version: your feedback | Screenshots and comments you send through TestFlight, crash reports, and emails to us | To find and fix problems before the app is released | Legitimate interest (art. 6(1)(f)) |
+| Connection data | IP address and app or device information of your sign-in to the anonymous account | To keep you signed in and the app secure | Legitimate interest (art. 6(1)(f)) |
+| Technical logs | Time of a request, IP address, error codes, and when your account asked for AI feedback; no text you wrote | To keep the app working and secure, and to limit AI use per account | Legitimate interest (art. 6(1)(f)) |
 
 **Problem reports.** If you use "Probleem melden", we store the task and screen, the reason and comment you chose, and the app version. If you tick "Mijn tekst meesturen", the report also links to your text and its feedback; we never make a copy of your text. Reports are deleted together with your account.
+
+**Test version.** We invite testers by email through TestFlight, an app by Apple. Apple gets your email address for the invitation. Apple also shows us information about the test, such as whether you installed the app, how often you opened it, your device, its system version and language, and crashes. With TestFlight feedback Apple also sends technical details of your phone, such as the time zone, the mobile provider, the battery level and the free storage. What you send with TestFlight goes through Apple to us; [Apple's privacy policy](https://www.apple.com/legal/privacy/) applies to what Apple does with it. A screenshot can show your text, so check it before you send it.
 
 We do not use your data for advertising, we do not sell it, and we do not build a profile of you for anyone else. The app contains no analytics or advertising trackers.
 
 Please do not write sensitive personal details (for example health information or your citizen service number) in practice texts. The tasks never ask for them; invented details work just as well.
+
+**On your phone.** The app also keeps some data on your phone: your settings, your sign-in to the anonymous account, which feedback you have opened, a copy of a text you have not handed in yet, and reading answers that have not reached our server yet. The copy of a text is removed when you hand it in. A reading answer is removed when our server has it.
 
 ## AI feedback on your writing
 
@@ -44,33 +50,47 @@ Before your first text is sent for AI feedback, the app asks for your permission
 
 When you hand in a writing task, your text is sent to an AI model that finds errors and suggests corrections. The scores themselves are calculated by our own software, following the official rating aspects. The AI does not decide your score.
 
+If you rewrite a sentence after the feedback, our own software checks it first. If it cannot decide, your new sentence is sent to the AI too.
+
 - **Model:** Claude by Anthropic, used through Amazon Bedrock (Amazon Web Services).
 - **Location:** processed only in the European Union, through Amazon's EU inference route starting in Frankfurt, Germany.
-- **Only your text:** we send the task and your text. We never send your account ID, name, email or any other detail that identifies you.
+- **What we send with a text:** the task, your text, the language for the explanations, and up to three kinds of mistakes you often make (for example "word order").
+- **What we sometimes send in a second request:** single sentences from your text with the changes the AI proposed, to check those changes.
+- **What we send with a rewritten sentence:** your new sentence, the original sentence, the mistake with our correction, the corrected sentence, the rule, and the language for the explanation.
+- **What we do not send:** your account ID or email address. The AI does see everything you write in the text itself.
 - **No training:** your texts are not used to train AI models.
 - **No storage at the AI provider:** Amazon Bedrock does not keep your text after it has answered; request logging is turned off.
 
 AI feedback can be wrong. It is a practice estimate, not an official exam score.
 
+**Reading.** Your reading answers are not sent to the AI. Our own software checks whether they are right.
+
 ## Where your data is stored and who processes it
 
-All your data is stored and processed in the European Union. We use two processors, each under a data processing agreement as the GDPR requires.
+The data from the app is stored in the European Union, in Frankfurt (Germany). For this data we use two processors, each under a data processing agreement as the GDPR requires.
 
 | Processor | What they do for us | Where |
 | --- | --- | --- |
 | Supabase | Database, sign-in for the anonymous account, server functions | EU, Frankfurt (Germany) |
 | Amazon Web Services (Amazon Bedrock) | Runs the AI model that checks your writing | EU, through Amazon's EU inference route |
 
-Your data is stored and processed in the European Union. Some of our processors' support teams and sub-processors are outside the European Economic Area (for Supabase: the United States and Singapore). When they can access personal data from there, that transfer is covered by the EU Standard Contractual Clauses in their data processing agreements.
+Some of our processors' support teams and sub-processors are outside the European Economic Area (for Supabase: the United States and Singapore). When they can access personal data from there, that transfer is covered by the EU Standard Contractual Clauses in their data processing agreements.
 
-The app is distributed through Apple's App Store. Apple's own privacy policy applies to the store and to your device.
+**Email to us.** Email to our tussenregel.nl addresses does not go through the app. Two services handle it, and both can process it outside the European Union:
+
+- **ImprovMX** (ImprovMX Incorporated, United States) forwards the email to our mailbox. According to ImprovMX, it receives the email in France, deletes it once it is delivered, and uses servers in France and in the United States to send it on. By default it keeps a log for 7 days, with details such as the sender, the recipient and the subject.
+- **Gmail** (Google Ireland Limited) keeps the email in our mailbox. According to Google, it has servers around the world, and data can be processed outside your country. For transfers outside the European Economic Area, Google says it relies on decisions of the European Commission that a country protects data well enough, and on the EU Standard Contractual Clauses.
+
+The app is distributed by Apple: the test version through TestFlight, later versions through the App Store. Apple's own privacy policy applies to them and to your device.
 
 ## How long we keep your data
 
 - **While you use the app:** we keep your settings, texts and feedback so your progress stays available.
-- **Delete your account any time:** Settings → Meer → Account → delete. This removes your account and all data linked to it straight away. It cannot be undone.
+- **Delete your account any time:** Settings → Meer → Account → delete. This removes your account and all data linked to it straight away, also the texts and answers kept on your phone. It cannot be undone. Your app settings, such as language and appearance, stay on your phone until you remove the app.
 - **Trial accounts:** an anonymous account and its data are kept until you delete the account.
-- **Technical logs:** request logs are kept for 1 day. The record of when your account asked for AI feedback (no text) is cleared of entries older than 2 days each time you ask for feedback again, and removed completely when you delete your account.
+- **Test version:** your email address is in our list of testers until you ask us to remove it or the test ends. Your invitation, TestFlight feedback and emails are not linked to your account in the app, so deleting your account does not remove them. Email us, and we delete what we have. Apple keeps TestFlight feedback for up to one year under its own policy.
+- **Connection data:** the data of your sign-in is kept until you delete your account.
+- **Technical logs:** request logs are kept for 1 day. The record of when your account asked for AI feedback (no text) is cleared of entries older than 2 days each time you ask for feedback again, and removed completely when you delete your account. The date of each feedback and a count per day stay until you delete your account.
 - **Consent record:** kept as long as your account exists, deleted with it.
 - **Backups:** we keep no database backups, so deleted data is gone straight away.
 
@@ -96,6 +116,6 @@ If you are not happy with how we handle your data, you can complain to the Dutch
 
 **Security.** Data is encrypted in transit. Each account can only reach its own data, which the database enforces. Access to the systems that store or process your data (Supabase and Amazon Web Services) and to our code (GitHub) is limited and protected with two-factor authentication.
 
-**Changes.** When this policy changes, we update the date at the top and show a notice in the app for important changes.
+**Changes.** When this policy changes, we update this page and the date at the top.
 
 **Contact.** Ömer Kaan Tatar, privacy@tussenregel.nl. For help with the app: support@tussenregel.nl.
